@@ -24,6 +24,9 @@ class CubeGenerator extends GeometryGenerator {
   /// axis, so its overall dimensions are `2 * width` by `2 * height` by
   /// `2 * depth`. The result is a cube only when all three values are equal.
   ///
+  /// A negative value mirrors the mesh along that axis, so with an odd number
+  /// of negative values the faces point inward.
+  ///
   /// The [flags] parameter configures which vertex attributes to generate, and
   /// [filters] specifies any mesh transformations to apply after generation.
   MeshGeometry createCube(
